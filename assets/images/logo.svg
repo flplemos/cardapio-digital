@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Logo Espetaria Modelo">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#2a1a12"/>
+      <stop offset="1" stop-color="#0f0a08"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#EA580C"/>
+      <stop offset="0.6" stop-color="#F97316"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <path d="M100 26c8 17 27 27 27 50a27 27 0 0 1-54 0c0-11 6-19 11-25 1 8 5 13 10 14-3-14 2-28 6-39z" fill="url(#flame)"/>
+  <path d="M100 67c4 8 11 12 11 22a11 11 0 0 1-22 0c0-7 6-12 11-22z" fill="#FDE68A" opacity="0.9"/>
+  <g stroke="#d6d3d1" stroke-width="4" stroke-linecap="round">
+    <line x1="58" y1="114" x2="142" y2="114"/>
+  </g>
+  <g fill="#c2410c">
+    <rect x="72" y="107" width="13" height="14" rx="4"/>
+    <rect x="93" y="107" width="13" height="14" rx="4"/>
+    <rect x="114" y="107" width="13" height="14" rx="4"/>
+  </g>
+  <text x="100" y="146" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="3" fill="#F97316">ESPETARIA</text>
+  <text x="100" y="170" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="#fafaf9">MODELO</text>
+</svg>
